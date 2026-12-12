@@ -95,10 +95,13 @@ Hello! I'm Hamdan, an aspiring Full-Stack Developer passionate about technology,
 
 ## 🐍 Contribution Snake Animation
 
+
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-
+  <img
+    src="https://raw.githubusercontent.com/developmenthub10285-lang/developmenthub10285-lang/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
 </div>
 
 ---
