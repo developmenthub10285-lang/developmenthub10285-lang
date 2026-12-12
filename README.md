@@ -1,11 +1,16 @@
  
 <div align="center">
 
-# Hi, I'm Hamdan 👋
+# HAMDAN
 
-### Aspiring Full-Stack Developer 💻
+### Aspiring Full-Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Frontend+Developer+in+Progress;Learning+JavaScript+%F0%9F%9A%80;Future+Full+Stack+Developer;Building+My+Skills+Every+Day!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Learning+JavaScript+%F0%9F%9A%80;Building+Modern+Web+Experiences;Exploring+Frontend+Development;Future+Full-Stack+Developer" alt="Typing Animation" />
+
+<p>
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-58A6FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Currently%20Learning-success?style=for-the-badge" />
+</p>
 
 </div>
 
@@ -13,72 +18,86 @@
 
 ## 👨‍💻 About Me
 
-- 🌱 I'm currently learning **JavaScript**.
-- 💻 I have learned **HTML, CSS, and Bootstrap**.
-- 🎨 I also explore **Figma and UI Design**.
-- 📱 Learning Responsive Web Design and Media Queries.
-- 🚀 Working towards becoming a **Full-Stack Developer**.
-- 🎯 My goal is to build modern, responsive and useful web applications.
-- 📚 Always learning, building and improving.
+Hello! I'm Hamdan, an aspiring Full-Stack Developer passionate about technology, web development and building useful digital experiences.
+
+- 🌱 Currently learning **JavaScript**.
+- 💻 Knowledge of HTML5, CSS3 and Bootstrap.
+- 🎨 Exploring Figma and UI/UX design.
+- 📱 Practicing responsive web design and media queries.
+- 🚀 Working towards becoming a Full-Stack Developer.
+- 🎯 Interested in creating modern and practical web applications.
+
+> "Great developers are not born. They are built through consistency."
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Technologies & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,figma,vscode,git,github" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,figma,vscode,git,github&theme=dark" />
 
 </div>
 
 ---
 
-## 📊 My Learning Journey
+## 📚 Learning Roadmap
 
-| Technology | Status |
+| Technology | Progress |
 |---|---|
-| HTML5 | ✅ Learned |
-| CSS3 | ✅ Learned |
-| Bootstrap | ✅ Learned |
-| Responsive Design | 📚 Learning & Practicing |
-| Media Queries | 📚 Learning & Practicing |
-| Figma | 📚 Exploring |
-| JavaScript | 🔥 Currently Learning |
-| React.js | ⏳ Upcoming |
-| Node.js | ⏳ Upcoming |
-| MongoDB | ⏳ Upcoming |
+| HTML5 | Completed |
+| CSS3 | Completed |
+| Bootstrap | Completed |
+| Responsive Design | Practicing |
+| Media Queries | Practicing |
+| Figma | Exploring |
+| JavaScript | Currently Learning |
+| React.js | Upcoming |
+| Node.js | Upcoming |
+| Express.js | Upcoming |
+| MongoDB | Upcoming |
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 My Development Goals
 
-- [ ] Master JavaScript
+- [ ] Build strong JavaScript fundamentals
+- [ ] Create interactive frontend projects
 - [ ] Learn React.js
-- [ ] Learn Node.js
-- [ ] Learn Express.js
-- [ ] Learn MongoDB
-- [ ] Build real-world projects
-- [ ] Become a Full-Stack Developer
+- [ ] Learn Node.js and Express.js
+- [ ] Understand databases and MongoDB
+- [ ] Build full-stack applications
+- [ ] Develop real-world projects
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake Animation
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 
 </div>
 
@@ -86,10 +105,12 @@
 
 <div align="center">
 
-### 💡 Developer Mindset
+### 💡 My Philosophy
 
-"First, solve the problem. Then, write the code."
+**Learn → Practice → Build → Improve**
 
-**Still learning. Still building. Never stopping. 🚀**
+I believe in consistent learning, practical experience and continuous improvement.
+
+### Thanks for visiting my profile! 🚀
 
 </div>
